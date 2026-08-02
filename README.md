@@ -1,5 +1,7 @@
 # Milestone Escrow — Solidity Portfolio Sample
 
+[![Solidity tests](https://github.com/666111-collab/milestone-escrow-solidity/actions/workflows/test.yml/badge.svg)](https://github.com/666111-collab/milestone-escrow-solidity/actions/workflows/test.yml)
+
 A compact ERC-20 milestone payment contract demonstrating Solidity state-machine design, access control, safe token transfers, event-driven integration, and automated tests.
 
 This is a self-directed portfolio project. It was not commissioned by a client and is not presented as production-ready financial infrastructure.
