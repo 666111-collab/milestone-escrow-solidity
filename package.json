@@ -1,0 +1,20 @@
+{
+  "name": "milestone-escrow-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Potato <tyd666111@gmail.com>",
+  "license": "MIT",
+  "description": "A testnet-only ERC-20 milestone escrow portfolio project.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.26.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}
